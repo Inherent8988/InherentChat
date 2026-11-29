@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090611">
+  <title>InherentChat — InherentStudio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      color: #f5f0ff;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 80% 85%, rgba(83, 35, 130, .34), transparent 48%),
+        radial-gradient(ellipse at 12% 10%, rgba(47, 25, 83, .30), transparent 45%),
+        linear-gradient(135deg, #050408 0%, #10091b 52%, #160b25 100%);
+      display: flex;
+      flex-direction: column;
+    }
+    header { padding: 30px clamp(22px, 6vw, 76px); }
+    .brand { font-size: clamp(25px, 4vw, 34px); font-weight: 800; letter-spacing: -.8px; }
+    main {
+      width: min(900px, 100%);
+      margin: auto;
+      padding: 70px 24px 110px;
+      text-align: center;
+    }
+    .mark {
+      width: 76px; height: 76px; margin: 0 auto 28px;
+      display: grid; place-items: center; border-radius: 23px;
+      background: linear-gradient(145deg, #8c45d6, #51218e);
+      box-shadow: 0 12px 55px rgba(128, 63, 205, .28);
+      font-size: 34px; font-weight: 900;
+    }
+    h1 { margin: 0 0 18px; font-size: clamp(42px, 8vw, 70px); letter-spacing: -2.5px; }
+    p {
+      max-width: 620px; margin: 0 auto 34px; color: #c8bdd8;
+      font-size: clamp(16px, 2.5vw, 19px); line-height: 1.7;
+    }
+    .download {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 190px; padding: 16px 30px; border-radius: 14px;
+      color: white; text-decoration: none; font-size: 17px; font-weight: 750;
+      background: linear-gradient(135deg, #9149df, #6427a8);
+      box-shadow: 0 10px 35px rgba(123, 55, 194, .28);
+      transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+    }
+    .download:hover { transform: translateY(-3px); filter: brightness(1.12); box-shadow: 0 14px 42px rgba(123, 55, 194, .4); }
+    .download:active { transform: translateY(0); }
+    .note { margin-top: 16px; color: #81758f; font-size: 13px; }
+    footer { padding: 22px; text-align: center; color: #766b82; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header><div class="brand">InherentChat</div></header>
+  <main>
+    <div class="mark">I</div>
+    <h1>InherentChat</h1>
+    <p>IChat - это мессенджер с виртуальными номерами от InherentStudio!</p>
+    <a class="download" href="InherentChat.apk" download>Download</a>
+    <div class="note">Android APK · InherentStudio</div>
+  </main>
+  <footer>© InherentStudio</footer>
+</body>
+</html>
